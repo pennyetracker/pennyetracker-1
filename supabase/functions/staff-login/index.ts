@@ -55,7 +55,7 @@ Deno.serve(async (req) => {
   }
 });
 
-async function findUserByPhone(admin: ReturnType<typeof createClient>, phone: string) {
+async function findUserByPhone(admin: any, phone: string) {
   const wantDigits = phone.replace(/\D/g, "");
   for (let page = 1; page <= 10; page += 1) {
     const { data, error } = await admin.auth.admin.listUsers({ page, perPage: 1000 });
