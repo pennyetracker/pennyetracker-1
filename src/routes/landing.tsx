@@ -71,10 +71,7 @@ function Landing() {
 
   useEffect(() => {
     if (loading) return;
-    if (!user) {
-      navigate({ to: "/staff/login" });
-      return;
-    }
+    if (!user) return;
     if (isAdmin) return;
     if (roles.includes("delivery")) navigate({ to: "/delivery/dashboard" });
     else navigate({ to: "/staff/pending" });
@@ -119,10 +116,16 @@ function Landing() {
             <Button variant="ghost" size="sm" asChild>
               <Link to="/delivery-partners">Partners</Link>
             </Button>
-            <Button variant="destructive" size="sm" onClick={handleLogout}>
-              <LogOut className="mr-1.5 h-4 w-4" />
-              Logout
-            </Button>
+            {user ? (
+              <Button variant="destructive" size="sm" onClick={handleLogout}>
+                <LogOut className="mr-1.5 h-4 w-4" />
+                Logout
+              </Button>
+            ) : (
+              <Button size="sm" asChild>
+                <Link to="/staff/login">Sign in</Link>
+              </Button>
+            )}
           </div>
         </div>
       </nav>

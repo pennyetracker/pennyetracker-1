@@ -9,60 +9,40 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as PickupPointsRouteImport } from './routes/pickup-points'
-import { Route as LocationTrackingRouteImport } from './routes/location-tracking'
-import { Route as LandingRouteImport } from './routes/landing'
-import { Route as DeliveryPartnersRouteImport } from './routes/delivery-partners'
-import { Route as AuthRouteImport } from './routes/auth'
-import { Route as AdminRouteImport } from './routes/admin'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as UpdateLocationIndexRouteImport } from './routes/update-location.index'
-import { Route as OrdersIndexRouteImport } from './routes/orders.index'
-import { Route as MarkingIndexRouteImport } from './routes/marking.index'
+import { Route as AdminRouteImport } from './routes/admin'
+import { Route as AuthRouteImport } from './routes/auth'
+import { Route as DeliveryPartnersRouteImport } from './routes/delivery-partners'
+import { Route as LandingRouteImport } from './routes/landing'
+import { Route as LocationTrackingRouteImport } from './routes/location-tracking'
+import { Route as PickupPointsRouteImport } from './routes/pickup-points'
 import { Route as AdminIndexRouteImport } from './routes/admin.index'
-import { Route as UpdateLocationWardRouteImport } from './routes/update-location.ward'
-import { Route as UpdateLocationPickupPointRouteImport } from './routes/update-location.pickup-point'
-import { Route as UpdateLocationPanchayathRouteImport } from './routes/update-location.panchayath'
-import { Route as StaffSignupRouteImport } from './routes/staff.signup'
-import { Route as StaffPendingRouteImport } from './routes/staff.pending'
-import { Route as StaffLoginRouteImport } from './routes/staff.login'
-import { Route as MarkingWardRouteImport } from './routes/marking.ward'
-import { Route as MarkingPanchayathRouteImport } from './routes/marking.panchayath'
-import { Route as MapPanchayathRouteImport } from './routes/map.panchayath'
-import { Route as DeliveryDashboardRouteImport } from './routes/delivery.dashboard'
-import { Route as AdminUsersRouteImport } from './routes/admin.users'
-import { Route as AdminStaffRouteImport } from './routes/admin.staff'
-import { Route as AdminSettingsRouteImport } from './routes/admin.settings'
-import { Route as AdminMappingRouteImport } from './routes/admin.mapping'
-import { Route as AdminLocationsRouteImport } from './routes/admin.locations'
 import { Route as AdminAdminsRouteImport } from './routes/admin.admins'
+import { Route as AdminLocationsRouteImport } from './routes/admin.locations'
+import { Route as AdminMappingRouteImport } from './routes/admin.mapping'
+import { Route as AdminSettingsRouteImport } from './routes/admin.settings'
+import { Route as AdminStaffRouteImport } from './routes/admin.staff'
+import { Route as AdminUsersRouteImport } from './routes/admin.users'
+import { Route as DeliveryDashboardRouteImport } from './routes/delivery.dashboard'
+import { Route as MapPanchayathRouteImport } from './routes/map.panchayath'
+import { Route as MarkingIndexRouteImport } from './routes/marking.index'
+import { Route as MarkingPanchayathRouteImport } from './routes/marking.panchayath'
+import { Route as MarkingWardRouteImport } from './routes/marking.ward'
+import { Route as OrdersIndexRouteImport } from './routes/orders.index'
+import { Route as StaffLoginRouteImport } from './routes/staff.login'
+import { Route as StaffPendingRouteImport } from './routes/staff.pending'
+import { Route as StaffSignupRouteImport } from './routes/staff.signup'
+import { Route as UpdateLocationIndexRouteImport } from './routes/update-location.index'
+import { Route as UpdateLocationPanchayathRouteImport } from './routes/update-location.panchayath'
+import { Route as UpdateLocationPickupPointRouteImport } from './routes/update-location.pickup-point'
+import { Route as UpdateLocationWardRouteImport } from './routes/update-location.ward'
 import { Route as AdminMappingIndexRouteImport } from './routes/admin.mapping.index'
-import { Route as AdminMappingWardRouteImport } from './routes/admin.mapping.ward'
 import { Route as AdminMappingPanchayathRouteImport } from './routes/admin.mapping.panchayath'
+import { Route as AdminMappingWardRouteImport } from './routes/admin.mapping.ward'
 
-const PickupPointsRoute = PickupPointsRouteImport.update({
-  id: '/pickup-points',
-  path: '/pickup-points',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LocationTrackingRoute = LocationTrackingRouteImport.update({
-  id: '/location-tracking',
-  path: '/location-tracking',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LandingRoute = LandingRouteImport.update({
-  id: '/landing',
-  path: '/landing',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DeliveryPartnersRoute = DeliveryPartnersRouteImport.update({
-  id: '/delivery-partners',
-  path: '/delivery-partners',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AuthRoute = AuthRouteImport.update({
-  id: '/auth',
-  path: '/auth',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AdminRoute = AdminRouteImport.update({
@@ -70,24 +50,29 @@ const AdminRoute = AdminRouteImport.update({
   path: '/admin',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const AuthRoute = AuthRouteImport.update({
+  id: '/auth',
+  path: '/auth',
   getParentRoute: () => rootRouteImport,
 } as any)
-const UpdateLocationIndexRoute = UpdateLocationIndexRouteImport.update({
-  id: '/update-location/',
-  path: '/update-location/',
+const DeliveryPartnersRoute = DeliveryPartnersRouteImport.update({
+  id: '/delivery-partners',
+  path: '/delivery-partners',
   getParentRoute: () => rootRouteImport,
 } as any)
-const OrdersIndexRoute = OrdersIndexRouteImport.update({
-  id: '/orders/',
-  path: '/orders/',
+const LandingRoute = LandingRouteImport.update({
+  id: '/landing',
+  path: '/landing',
   getParentRoute: () => rootRouteImport,
 } as any)
-const MarkingIndexRoute = MarkingIndexRouteImport.update({
-  id: '/marking/',
-  path: '/marking/',
+const LocationTrackingRoute = LocationTrackingRouteImport.update({
+  id: '/location-tracking',
+  path: '/location-tracking',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PickupPointsRoute = PickupPointsRouteImport.update({
+  id: '/pickup-points',
+  path: '/pickup-points',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AdminIndexRoute = AdminIndexRouteImport.update({
@@ -95,76 +80,9 @@ const AdminIndexRoute = AdminIndexRouteImport.update({
   path: '/',
   getParentRoute: () => AdminRoute,
 } as any)
-const UpdateLocationWardRoute = UpdateLocationWardRouteImport.update({
-  id: '/update-location/ward',
-  path: '/update-location/ward',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const UpdateLocationPickupPointRoute =
-  UpdateLocationPickupPointRouteImport.update({
-    id: '/update-location/pickup-point',
-    path: '/update-location/pickup-point',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const UpdateLocationPanchayathRoute =
-  UpdateLocationPanchayathRouteImport.update({
-    id: '/update-location/panchayath',
-    path: '/update-location/panchayath',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const StaffSignupRoute = StaffSignupRouteImport.update({
-  id: '/staff/signup',
-  path: '/staff/signup',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const StaffPendingRoute = StaffPendingRouteImport.update({
-  id: '/staff/pending',
-  path: '/staff/pending',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const StaffLoginRoute = StaffLoginRouteImport.update({
-  id: '/staff/login',
-  path: '/staff/login',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MarkingWardRoute = MarkingWardRouteImport.update({
-  id: '/marking/ward',
-  path: '/marking/ward',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MarkingPanchayathRoute = MarkingPanchayathRouteImport.update({
-  id: '/marking/panchayath',
-  path: '/marking/panchayath',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MapPanchayathRoute = MapPanchayathRouteImport.update({
-  id: '/map/panchayath',
-  path: '/map/panchayath',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DeliveryDashboardRoute = DeliveryDashboardRouteImport.update({
-  id: '/delivery/dashboard',
-  path: '/delivery/dashboard',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminUsersRoute = AdminUsersRouteImport.update({
-  id: '/users',
-  path: '/users',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminStaffRoute = AdminStaffRouteImport.update({
-  id: '/staff',
-  path: '/staff',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminSettingsRoute = AdminSettingsRouteImport.update({
-  id: '/settings',
-  path: '/settings',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminMappingRoute = AdminMappingRouteImport.update({
-  id: '/mapping',
-  path: '/mapping',
+const AdminAdminsRoute = AdminAdminsRouteImport.update({
+  id: '/admins',
+  path: '/admins',
   getParentRoute: () => AdminRoute,
 } as any)
 const AdminLocationsRoute = AdminLocationsRouteImport.update({
@@ -172,24 +90,106 @@ const AdminLocationsRoute = AdminLocationsRouteImport.update({
   path: '/locations',
   getParentRoute: () => AdminRoute,
 } as any)
-const AdminAdminsRoute = AdminAdminsRouteImport.update({
-  id: '/admins',
-  path: '/admins',
+const AdminMappingRoute = AdminMappingRouteImport.update({
+  id: '/mapping',
+  path: '/mapping',
   getParentRoute: () => AdminRoute,
+} as any)
+const AdminSettingsRoute = AdminSettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminStaffRoute = AdminStaffRouteImport.update({
+  id: '/staff',
+  path: '/staff',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminUsersRoute = AdminUsersRouteImport.update({
+  id: '/users',
+  path: '/users',
+  getParentRoute: () => AdminRoute,
+} as any)
+const DeliveryDashboardRoute = DeliveryDashboardRouteImport.update({
+  id: '/delivery/dashboard',
+  path: '/delivery/dashboard',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MapPanchayathRoute = MapPanchayathRouteImport.update({
+  id: '/map/panchayath',
+  path: '/map/panchayath',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MarkingIndexRoute = MarkingIndexRouteImport.update({
+  id: '/marking/',
+  path: '/marking/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MarkingPanchayathRoute = MarkingPanchayathRouteImport.update({
+  id: '/marking/panchayath',
+  path: '/marking/panchayath',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MarkingWardRoute = MarkingWardRouteImport.update({
+  id: '/marking/ward',
+  path: '/marking/ward',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OrdersIndexRoute = OrdersIndexRouteImport.update({
+  id: '/orders/',
+  path: '/orders/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StaffLoginRoute = StaffLoginRouteImport.update({
+  id: '/staff/login',
+  path: '/staff/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StaffPendingRoute = StaffPendingRouteImport.update({
+  id: '/staff/pending',
+  path: '/staff/pending',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StaffSignupRoute = StaffSignupRouteImport.update({
+  id: '/staff/signup',
+  path: '/staff/signup',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const UpdateLocationIndexRoute = UpdateLocationIndexRouteImport.update({
+  id: '/update-location/',
+  path: '/update-location/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const UpdateLocationPanchayathRoute =
+  UpdateLocationPanchayathRouteImport.update({
+    id: '/update-location/panchayath',
+    path: '/update-location/panchayath',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const UpdateLocationPickupPointRoute =
+  UpdateLocationPickupPointRouteImport.update({
+    id: '/update-location/pickup-point',
+    path: '/update-location/pickup-point',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const UpdateLocationWardRoute = UpdateLocationWardRouteImport.update({
+  id: '/update-location/ward',
+  path: '/update-location/ward',
+  getParentRoute: () => rootRouteImport,
 } as any)
 const AdminMappingIndexRoute = AdminMappingIndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => AdminMappingRoute,
 } as any)
-const AdminMappingWardRoute = AdminMappingWardRouteImport.update({
-  id: '/ward',
-  path: '/ward',
-  getParentRoute: () => AdminMappingRoute,
-} as any)
 const AdminMappingPanchayathRoute = AdminMappingPanchayathRouteImport.update({
   id: '/panchayath',
   path: '/panchayath',
+  getParentRoute: () => AdminMappingRoute,
+} as any)
+const AdminMappingWardRoute = AdminMappingWardRouteImport.update({
+  id: '/ward',
+  path: '/ward',
   getParentRoute: () => AdminMappingRoute,
 } as any)
 
@@ -410,39 +410,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/pickup-points': {
-      id: '/pickup-points'
-      path: '/pickup-points'
-      fullPath: '/pickup-points'
-      preLoaderRoute: typeof PickupPointsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/location-tracking': {
-      id: '/location-tracking'
-      path: '/location-tracking'
-      fullPath: '/location-tracking'
-      preLoaderRoute: typeof LocationTrackingRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/landing': {
-      id: '/landing'
-      path: '/landing'
-      fullPath: '/landing'
-      preLoaderRoute: typeof LandingRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/delivery-partners': {
-      id: '/delivery-partners'
-      path: '/delivery-partners'
-      fullPath: '/delivery-partners'
-      preLoaderRoute: typeof DeliveryPartnersRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/auth': {
-      id: '/auth'
-      path: '/auth'
-      fullPath: '/auth'
-      preLoaderRoute: typeof AuthRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/admin': {
@@ -452,32 +424,39 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/auth': {
+      id: '/auth'
+      path: '/auth'
+      fullPath: '/auth'
+      preLoaderRoute: typeof AuthRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/update-location/': {
-      id: '/update-location/'
-      path: '/update-location'
-      fullPath: '/update-location/'
-      preLoaderRoute: typeof UpdateLocationIndexRouteImport
+    '/delivery-partners': {
+      id: '/delivery-partners'
+      path: '/delivery-partners'
+      fullPath: '/delivery-partners'
+      preLoaderRoute: typeof DeliveryPartnersRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/orders/': {
-      id: '/orders/'
-      path: '/orders'
-      fullPath: '/orders/'
-      preLoaderRoute: typeof OrdersIndexRouteImport
+    '/landing': {
+      id: '/landing'
+      path: '/landing'
+      fullPath: '/landing'
+      preLoaderRoute: typeof LandingRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/marking/': {
-      id: '/marking/'
-      path: '/marking'
-      fullPath: '/marking/'
-      preLoaderRoute: typeof MarkingIndexRouteImport
+    '/location-tracking': {
+      id: '/location-tracking'
+      path: '/location-tracking'
+      fullPath: '/location-tracking'
+      preLoaderRoute: typeof LocationTrackingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pickup-points': {
+      id: '/pickup-points'
+      path: '/pickup-points'
+      fullPath: '/pickup-points'
+      preLoaderRoute: typeof PickupPointsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/admin/': {
@@ -487,102 +466,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminIndexRouteImport
       parentRoute: typeof AdminRoute
     }
-    '/update-location/ward': {
-      id: '/update-location/ward'
-      path: '/update-location/ward'
-      fullPath: '/update-location/ward'
-      preLoaderRoute: typeof UpdateLocationWardRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/update-location/pickup-point': {
-      id: '/update-location/pickup-point'
-      path: '/update-location/pickup-point'
-      fullPath: '/update-location/pickup-point'
-      preLoaderRoute: typeof UpdateLocationPickupPointRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/update-location/panchayath': {
-      id: '/update-location/panchayath'
-      path: '/update-location/panchayath'
-      fullPath: '/update-location/panchayath'
-      preLoaderRoute: typeof UpdateLocationPanchayathRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/staff/signup': {
-      id: '/staff/signup'
-      path: '/staff/signup'
-      fullPath: '/staff/signup'
-      preLoaderRoute: typeof StaffSignupRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/staff/pending': {
-      id: '/staff/pending'
-      path: '/staff/pending'
-      fullPath: '/staff/pending'
-      preLoaderRoute: typeof StaffPendingRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/staff/login': {
-      id: '/staff/login'
-      path: '/staff/login'
-      fullPath: '/staff/login'
-      preLoaderRoute: typeof StaffLoginRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/marking/ward': {
-      id: '/marking/ward'
-      path: '/marking/ward'
-      fullPath: '/marking/ward'
-      preLoaderRoute: typeof MarkingWardRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/marking/panchayath': {
-      id: '/marking/panchayath'
-      path: '/marking/panchayath'
-      fullPath: '/marking/panchayath'
-      preLoaderRoute: typeof MarkingPanchayathRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/map/panchayath': {
-      id: '/map/panchayath'
-      path: '/map/panchayath'
-      fullPath: '/map/panchayath'
-      preLoaderRoute: typeof MapPanchayathRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/delivery/dashboard': {
-      id: '/delivery/dashboard'
-      path: '/delivery/dashboard'
-      fullPath: '/delivery/dashboard'
-      preLoaderRoute: typeof DeliveryDashboardRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/users': {
-      id: '/admin/users'
-      path: '/users'
-      fullPath: '/admin/users'
-      preLoaderRoute: typeof AdminUsersRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/admin/staff': {
-      id: '/admin/staff'
-      path: '/staff'
-      fullPath: '/admin/staff'
-      preLoaderRoute: typeof AdminStaffRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/admin/settings': {
-      id: '/admin/settings'
-      path: '/settings'
-      fullPath: '/admin/settings'
-      preLoaderRoute: typeof AdminSettingsRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/admin/mapping': {
-      id: '/admin/mapping'
-      path: '/mapping'
-      fullPath: '/admin/mapping'
-      preLoaderRoute: typeof AdminMappingRouteImport
+    '/admin/admins': {
+      id: '/admin/admins'
+      path: '/admins'
+      fullPath: '/admin/admins'
+      preLoaderRoute: typeof AdminAdminsRouteImport
       parentRoute: typeof AdminRoute
     }
     '/admin/locations': {
@@ -592,12 +480,124 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminLocationsRouteImport
       parentRoute: typeof AdminRoute
     }
-    '/admin/admins': {
-      id: '/admin/admins'
-      path: '/admins'
-      fullPath: '/admin/admins'
-      preLoaderRoute: typeof AdminAdminsRouteImport
+    '/admin/mapping': {
+      id: '/admin/mapping'
+      path: '/mapping'
+      fullPath: '/admin/mapping'
+      preLoaderRoute: typeof AdminMappingRouteImport
       parentRoute: typeof AdminRoute
+    }
+    '/admin/settings': {
+      id: '/admin/settings'
+      path: '/settings'
+      fullPath: '/admin/settings'
+      preLoaderRoute: typeof AdminSettingsRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/staff': {
+      id: '/admin/staff'
+      path: '/staff'
+      fullPath: '/admin/staff'
+      preLoaderRoute: typeof AdminStaffRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/users': {
+      id: '/admin/users'
+      path: '/users'
+      fullPath: '/admin/users'
+      preLoaderRoute: typeof AdminUsersRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/delivery/dashboard': {
+      id: '/delivery/dashboard'
+      path: '/delivery/dashboard'
+      fullPath: '/delivery/dashboard'
+      preLoaderRoute: typeof DeliveryDashboardRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/map/panchayath': {
+      id: '/map/panchayath'
+      path: '/map/panchayath'
+      fullPath: '/map/panchayath'
+      preLoaderRoute: typeof MapPanchayathRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/marking/': {
+      id: '/marking/'
+      path: '/marking'
+      fullPath: '/marking/'
+      preLoaderRoute: typeof MarkingIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/marking/panchayath': {
+      id: '/marking/panchayath'
+      path: '/marking/panchayath'
+      fullPath: '/marking/panchayath'
+      preLoaderRoute: typeof MarkingPanchayathRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/marking/ward': {
+      id: '/marking/ward'
+      path: '/marking/ward'
+      fullPath: '/marking/ward'
+      preLoaderRoute: typeof MarkingWardRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/orders/': {
+      id: '/orders/'
+      path: '/orders'
+      fullPath: '/orders/'
+      preLoaderRoute: typeof OrdersIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/staff/login': {
+      id: '/staff/login'
+      path: '/staff/login'
+      fullPath: '/staff/login'
+      preLoaderRoute: typeof StaffLoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/staff/pending': {
+      id: '/staff/pending'
+      path: '/staff/pending'
+      fullPath: '/staff/pending'
+      preLoaderRoute: typeof StaffPendingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/staff/signup': {
+      id: '/staff/signup'
+      path: '/staff/signup'
+      fullPath: '/staff/signup'
+      preLoaderRoute: typeof StaffSignupRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/update-location/': {
+      id: '/update-location/'
+      path: '/update-location'
+      fullPath: '/update-location/'
+      preLoaderRoute: typeof UpdateLocationIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/update-location/panchayath': {
+      id: '/update-location/panchayath'
+      path: '/update-location/panchayath'
+      fullPath: '/update-location/panchayath'
+      preLoaderRoute: typeof UpdateLocationPanchayathRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/update-location/pickup-point': {
+      id: '/update-location/pickup-point'
+      path: '/update-location/pickup-point'
+      fullPath: '/update-location/pickup-point'
+      preLoaderRoute: typeof UpdateLocationPickupPointRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/update-location/ward': {
+      id: '/update-location/ward'
+      path: '/update-location/ward'
+      fullPath: '/update-location/ward'
+      preLoaderRoute: typeof UpdateLocationWardRouteImport
+      parentRoute: typeof rootRouteImport
     }
     '/admin/mapping/': {
       id: '/admin/mapping/'
@@ -606,18 +606,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminMappingIndexRouteImport
       parentRoute: typeof AdminMappingRoute
     }
-    '/admin/mapping/ward': {
-      id: '/admin/mapping/ward'
-      path: '/ward'
-      fullPath: '/admin/mapping/ward'
-      preLoaderRoute: typeof AdminMappingWardRouteImport
-      parentRoute: typeof AdminMappingRoute
-    }
     '/admin/mapping/panchayath': {
       id: '/admin/mapping/panchayath'
       path: '/panchayath'
       fullPath: '/admin/mapping/panchayath'
       preLoaderRoute: typeof AdminMappingPanchayathRouteImport
+      parentRoute: typeof AdminMappingRoute
+    }
+    '/admin/mapping/ward': {
+      id: '/admin/mapping/ward'
+      path: '/ward'
+      fullPath: '/admin/mapping/ward'
+      preLoaderRoute: typeof AdminMappingWardRouteImport
       parentRoute: typeof AdminMappingRoute
     }
   }
@@ -686,3 +686,13 @@ const rootRouteChildren: RootRouteChildren = {
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
+
+import type { getRouter } from './router.tsx'
+import type { startInstance } from './start.ts'
+declare module '@tanstack/react-start' {
+  interface Register {
+    ssr: true
+    router: Awaited<ReturnType<typeof getRouter>>
+    config: Awaited<ReturnType<typeof startInstance.getOptions>>
+  }
+}
