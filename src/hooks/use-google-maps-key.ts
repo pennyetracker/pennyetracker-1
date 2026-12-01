@@ -8,13 +8,9 @@ export function useGoogleMapsKey(): string | null {
   const { data } = useQuery({
     queryKey: ["app_settings", GOOGLE_MAPS_KEY_NAME],
     queryFn: async () => {
-      const { data, error } = await supabase
-        .from("app_settings")
-        .select("value")
-        .eq("key", GOOGLE_MAPS_KEY_NAME)
-        .maybeSingle();
+      const { data, error } = await supabase.rpc("get_public_google_maps_key");
       if (error) throw error;
-      return (data?.value as string | null) ?? null;
+      return (data as string | null) ?? null;
     },
     staleTime: 5 * 60_000,
   });
